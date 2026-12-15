@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clavyr: script para mIRC</title>
+<meta name="description" content="Clavyr 9.6: script brasileiro para mIRC 7.86 ou superior, todo em português, com suporte a BrasIRC, Libera.Chat, Undernet e vIRCio.">
+<style>
+  :root {
+    --fundo: #0f1720;
+    --painel: #16212d;
+    --borda: #243447;
+    --texto: #e6edf3;
+    --suave: #9fb0c2;
+    --destaque: #3fb950;
+    --destaque-escuro: #2e8b3e;
+    --link: #58a6ff;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--fundo);
+    color: var(--texto);
+    font: 16px/1.6 "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
+  }
+  a { color: var(--link); }
+  .conteudo { max-width: 860px; margin: 0 auto; padding: 0 20px; }
+  header { padding: 64px 0 48px; text-align: center; border-bottom: 1px solid var(--borda); }
+  h1 { font-size: 56px; margin: 0; letter-spacing: 1px; }
+  .sub { font-size: 20px; color: var(--suave); margin: 8px 0 4px; }
+  .autor { font-size: 15px; color: var(--suave); margin: 0 0 32px; }
+  .botao {
+    display: inline-block; background: var(--destaque); color: #fff;
+    text-decoration: none; font-size: 22px; font-weight: 600;
+    padding: 16px 40px; border-radius: 8px;
+  }
+  .botao:hover { background: var(--destaque-escuro); }
+  .nota { font-size: 14px; color: var(--suave); margin-top: 14px; }
+  section { padding: 40px 0; border-bottom: 1px solid var(--borda); }
+  h2 { font-size: 26px; margin: 0 0 16px; }
+  p { margin: 0 0 12px; }
+  ol, ul { padding-left: 22px; margin: 0; }
+  li { margin-bottom: 8px; }
+  code { background: var(--painel); border: 1px solid var(--borda); border-radius: 4px; padding: 1px 6px; font-size: 14px; }
+  .redes { display: flex; flex-wrap: wrap; gap: 12px; list-style: none; padding: 0; }
+  .redes li { background: var(--painel); border: 1px solid var(--borda); border-radius: 20px; padding: 6px 18px; margin: 0; }
+  footer { padding: 32px 0 48px; color: var(--suave); font-size: 14px; text-align: center; }
+  @media (max-width: 520px) { h1 { font-size: 42px; } .botao { padding: 14px 28px; font-size: 19px; } }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="conteudo">
+    <h1>Clavyr</h1>
+    <p class="sub">Script brasileiro para mIRC (7.86+)</p>
+    <p class="autor">Rotinas por: Taciano &lt;<a href="mailto:tacianojm@gmail.com">tacianojm@gmail.com</a>&gt;</p>
+    <a class="botao" href="https://github.com/clavyr/clavyr/releases/latest/download/Clavyr.zip">Baixar o Clavyr 9.6</a>
+    <p class="nota">Arquivo Clavyr.zip · <a href="https://github.com/clavyr/clavyr/releases/latest">ver a versão no GitHub</a></p>
+  </div>
+</header>
+
+<main class="conteudo">
+
+  <section>
+    <h2>O que é</h2>
+    <p>O mIRC é um programa de acesso às redes de IRC. Já o IRC (Internet Relay Chat) é um protocolo de comunicação utilizado entre um cliente (como o mIRC) e um servidor (IRCd), assim como entre dois servidores. E scripts (como o Clavyr) nada mais são do que configurações e programações adicionadas ao mIRC para facilitar sua vida no IRC.</p>
+    <p>O Clavyr é um script para usuários avançados e disponibiliza um vasto acervo de comandos, principalmente para proteção, logo, procure conhecer as opções existentes para facilitar ainda mais o uso.</p>
+    <p>Qualquer dúvida relacionada ao script original, basta mandar um e-mail descrevendo o problema, ou então nos procure nas redes BrasIRC, Libera.Chat, Undernet ou vIRCio.</p>
+  </section>
+
+  <section>
+    <h2>Requisitos</h2>
+    <ul>
+      <li>Windows com o <a href="https://www.mirc.com/">mIRC</a> 7.86 ou superior.</li>
+      <li>Nada mais: o Clavyr já vem com o mirc.ini e a pasta sistema prontos.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Instalação</h2>
+    <p>Descompacte o <code>Clavyr.zip</code> no diretório que preferir. Vai surgir uma pasta chamada Clavyr e dentro dela um arquivo "mirc.ini" e uma pasta chamada "sistema". Depois, baixe o mIRC 7.86 ou superior no site <a href="https://www.mirc.com">https://www.mirc.com</a>, rode o instalador, escolha a instalação portátil (portable) e aponte para a pasta do Clavyr. Por fim, abra o mirc.exe.</p>
+    <p>OBS: se o mIRC 7.86 ou superior já estiver instalado no seu computador, basta copiar o mirc.exe e colar na pasta em que descompactou o Clavyr.</p>
+  </section>
+
+  <section>
+    <h2>Novidades do Clavyr 9.6</h2>
+    <ul>
+      <li>Pontes (/pontes): nos canais ligados a outras plataformas (WhatsApp, Telegram, Discord e outras) pelo InterIRC Relay Chat, os nicks do relay não contam como clones nem como join flood, e o ban automático pega só o nick do relay, sem derrubar a ponte.</li>
+      <li>Nova rede InterIRC, com login por SASL.</li>
+      <li>O Status e as janelas abrem maximizados, e a lista de nicks tem a mesma largura em todos os canais.</li>
+      <li>Whois todo em português, na janela onde foi pedido, com o nível de IRCop identificado corretamente nas redes com UnrealIRCd 6.</li>
+      <li>Proteção de flood refeita: conta só as falas dos últimos segundos, sem somar falas antigas, e ganhou o flood de volume, que pega quem cola textos grandes.</li>
+      <li>Novas proteções contra capacitismo e homofobia, ao lado da de racismo.</li>
+      <li>As listas de palavras comparam a palavra ou a expressão inteira, sem pegar pedaço de outra palavra.</li>
+      <li>Proteção Exclusiva do canal (/protcanal) refeita igual às Proteções de Canal gerais, e com acesso pelo menu Comandos - Proteger - Canal.</li>
+      <li>Kick de reincidência: o segundo kick avisa que, se continuar, será ban.</li>
+      <li>Motivos de kick e ban e mensagens do mIRC (kick, modos, troca de nick e tópico) em português.</li>
+      <li>O mIRC pergunta se aceita o certificado de servidores SSL com certificado próprio, em vez de recusar sem avisar.</li>
+      <li>Undernet conecta pelo servidor de Miami, mais perto do Brasil.</li>
+      <li>Primeira configuração mais simples: sem a pergunta do e-mail, e com a Autoidentificação já ligada para quem informa a senha.</li>
+      <li>Notify List desligada ao abrir o mIRC.</li>
+      <li>O Clavyr agora exige o mIRC 7.86 ou superior.</li>
+      <li>O aviso de versão nova lê o arquivo de novidades inteiro (antes lia só o começo).</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Redes configuradas</h2>
+    <ul class="redes">
+      <li>BrasIRC</li>
+      <li>Libera.Chat</li>
+      <li>Undernet</li>
+      <li>vIRCio</li>
+      <li>InterIRC</li>
+      <li>VirtuaLife</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Repositório</h2>
+    <p>Código e versões: <a href="https://github.com/clavyr/clavyr">github.com/clavyr/clavyr</a></p>
+  </section>
+
+</main>
+
+<footer>
+  <div class="conteudo">Clavyr 9.6 · script para mIRC 7.86+</div>
+</footer>
+
+</body>
+</html>
