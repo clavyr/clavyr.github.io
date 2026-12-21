@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Clavyr · script para mIRC</title>
-<meta name="description" content="Clavyr 9.91 · script brasileiro para mIRC 7.86 ou superior, todo em português, com suporte a BrasIRC, Libera.Chat, Undernet e vIRCio.">
+<meta name="description" content="Clavyr 9.92 · script brasileiro para mIRC 7.86 ou superior, todo em português, com suporte a BrasIRC, Libera.Chat, Undernet e vIRCio.">
 <style>
   :root {
     --fundo: #0f1720;
@@ -55,7 +55,7 @@
     <h1>Clavyr</h1>
     <p class="sub">Script brasileiro para mIRC (7.86+)</p>
     <p class="autor">Rotinas por: Taciano &lt;<a href="mailto:tacianojm@gmail.com">tacianojm@gmail.com</a>&gt;</p>
-    <a class="botao" href="https://github.com/clavyr/clavyr/releases/latest/download/Clavyr.zip">Baixar o Clavyr 9.91</a>
+    <a class="botao" href="https://github.com/clavyr/clavyr/releases/latest/download/Clavyr.zip">Baixar o Clavyr 9.92</a>
     <p class="nota">Arquivo Clavyr.zip · <a href="https://github.com/clavyr/clavyr/releases/latest">ver a versão no GitHub</a></p>
   </div>
 </header>
@@ -84,14 +84,16 @@
   </section>
 
   <section>
-    <h2>Novidades do Clavyr 9.91</h2>
+    <h2>Novidades do Clavyr 9.92</h2>
     <ul>
-      <li>A Caça ao Pato (/pato) foi refeita: o Geral liga a caça em todas as redes e canais e, com ele desligado, cada canal tem a sua configuração, numa lista onde dá para ver e remover os canais.</li>
-      <li>Foi corrigido um erro em que uma mensagem só com um número ia parar na janela de recados como se fosse uma menção.</li>
-      <li>O comando /pato (Caça ao Pato) responde sozinho ao jogo do pato, atirando ou fazendo amizade quando o bot do jogo solta o pato.</li>
-      <li>O antigo Palavras de Alerta virou Recados e Alertas (/alertas), com a lista de palavras de alerta, a opção de recados e os botões Aplicar, Ajuda e Fechar.</li>
-      <li>A nova janela de recados (/recados) guarda as menções ao seu nick e às suas palavras de alerta feitas nos canais que você não estava olhando e, no away, também os PVTs, kicks, bans e mudanças nos seus modos.</li>
-      <li>O /quitall passa a funcionar como outro nome para o /aquit.</li>
+      <li>O Clavyr agora tem suporte ao bouncer ZNC: ele percebe sozinho quando a conexão é por um ZNC e abre a janela Bouncer da rede (ex: @Bouncer BrasIRC), com os dados da conexão e um menu específico com várias opções do bouncer ZNC (como replay, mudar whois etc) dentro dessa janela (/bouncer)</li>
+      <li>O novo dialog Bouncer (/bouncerconf), no Status e em Comandos, guarda os dados do seu bouncer e conecta nele sem você precisar montar o comando, e a senha fica criptografada.</li>
+      <li>As proteções e as respostas automáticas não agem mais sobre as mensagens antigas que o bouncer entrega quando você conecta.</li>
+      <li>Com conexão por bouncer, o tempo do away não recomeça mais do zero ao reconectar, e o F7 avisa quando você já está away</li>
+      <li>O novo comando /lido (ou Shift+F2) tira o destaque de todas as janelas com conversa nova, em todas as redes.</li>
+      <li>O novo comando /entregar guarda um recado para um nick e entrega em PVT quando ele aparecer na mesma rede.</li>
+      <li>O Editor de Logs (/logs) agora pode guardar os logs dos anos anteriores em pastas separadas por ano.</li>
+      <li>Na janela de recados, o duplo clique em qualquer parte do recado leva ao canal certo.</li>
     </ul>
   </section>
 
@@ -115,7 +117,7 @@
 </main>
 
 <footer>
-  <div class="conteudo">Clavyr 9.91 · script para mIRC 7.86+</div>
+  <div class="conteudo">Clavyr 9.92 · script para mIRC 7.86+</div>
 </footer>
 
 </body>
