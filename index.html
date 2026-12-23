@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Clavyr · script para mIRC</title>
-<meta name="description" content="Clavyr 9.92 · script brasileiro para mIRC 7.86 ou superior, todo em português, com suporte a BrasIRC, Libera.Chat, Undernet e vIRCio.">
+<meta name="description" content="Clavyr 9.93 · script brasileiro para mIRC 7.86 ou superior, todo em português, com suporte a BrasIRC, Libera.Chat, Undernet e vIRCio.">
 <style>
   :root {
     --fundo: #0f1720;
@@ -55,7 +55,7 @@
     <h1>Clavyr</h1>
     <p class="sub">Script brasileiro para mIRC (7.86+)</p>
     <p class="autor">Rotinas por: Taciano &lt;<a href="mailto:tacianojm@gmail.com">tacianojm@gmail.com</a>&gt;</p>
-    <a class="botao" href="https://github.com/clavyr/clavyr/releases/latest/download/Clavyr.zip">Baixar o Clavyr 9.92</a>
+    <a class="botao" href="https://github.com/clavyr/clavyr/releases/latest/download/Clavyr.zip">Baixar o Clavyr 9.93</a>
     <p class="nota">Arquivo Clavyr.zip · <a href="https://github.com/clavyr/clavyr/releases/latest">ver a versão no GitHub</a></p>
   </div>
 </header>
@@ -84,16 +84,36 @@
   </section>
 
   <section>
-    <h2>Novidades do Clavyr 9.92</h2>
+    <h2>Novidades do Clavyr 9.93</h2>
     <ul>
-      <li>O Clavyr agora tem suporte ao bouncer ZNC: ele percebe sozinho quando a conexão é por um ZNC e abre a janela Bouncer da rede (ex: @Bouncer BrasIRC), com os dados da conexão e um menu específico com várias opções do bouncer ZNC (como replay, mudar whois etc) dentro dessa janela (/bouncer)</li>
-      <li>O novo dialog Bouncer (/bouncerconf), no Status e em Comandos, guarda os dados do seu bouncer e conecta nele sem você precisar montar o comando, e a senha fica criptografada.</li>
-      <li>As proteções e as respostas automáticas não agem mais sobre as mensagens antigas que o bouncer entrega quando você conecta.</li>
-      <li>Com conexão por bouncer, o tempo do away não recomeça mais do zero ao reconectar, e o F7 avisa quando você já está away</li>
-      <li>O novo comando /lido (ou Shift+F2) tira o destaque de todas as janelas com conversa nova, em todas as redes.</li>
-      <li>O novo comando /entregar guarda um recado para um nick e entrega em PVT quando ele aparecer na mesma rede.</li>
-      <li>O Editor de Logs (/logs) agora pode guardar os logs dos anos anteriores em pastas separadas por ano.</li>
-      <li>Na janela de recados, o duplo clique em qualquer parte do recado leva ao canal certo.</li>
+      <li>O Filtro de PVT e DCC ganhou um dialog próprio (/filtro), onde você liga o filtro de PVT e o de DCC separadamente, cuida da lista de nicks liberados e escolhe por quantos minutos vale o Ignorar.</li>
+      <li>O menu Filtro de PVT e DCC ficou mais simples, só com Configurar e Ajuda.</li>
+      <li>O Clavyr não manda mais um notice automático para quem faz um pedido de DCC, e o aviso continua aparecendo na sua tela.</li>
+      <li>A Caça ao Pato ganhou a janela Meu Placar (/pato placar), que mostra o seu nível, o xp, os patos de hoje, o total no canal, o recorde de tempo e os itens achados em cada rede e canal, lidos das respostas do bot.</li>
+      <li>O menu Caça ao Pato no canal ganhou Meu Placar, Meu Nível, Top 5 e Recarregar, para usar com um clique.</li>
+      <li>Novo comando /spotify, que divulga no canal ou PVT aberto a música que toca no Spotify do seu computador.</li>
+      <li>O menu Divertir foi para o topo de Outros, no menu do canal, e ganhou o Spotify.</li>
+      <li>No dialog Bouncer, o Conectar abre outra janela de status quando a atual já está conectada ou ainda conectando, e só usa a atual quando ela está sem conexão.</li>
+      <li>A opção Dialogs ou Menus saiu do menu Configurar: o Clavyr agora usa sempre os dialogs.</li>
+      <li>O Notify ganhou um dialog próprio, em Listas, onde você liga o notify, cuida da lista de nicks com as notas, abre a janela do Notify e escolhe a mensagem automática para quem conectar.</li>
+      <li>O menu Notify ficou mais simples, só com Configurar e Ajuda.</li>
+      <li>O Clavyr agora lembra se você deixou o notify ligado, em vez de desligar toda vez que o mIRC abre.</li>
+      <li>Foi corrigida a mensagem automática para quem conecta, que não era enviada.</li>
+      <li>O menu Configurar foi reorganizado, com os itens em uma ordem mais fácil de achar.</li>
+      <li>O dialog Dados Pessoais foi refeito: nome, nick, nick reserva e e-mail aparecem em campos já preenchidos, e um botão abre a lista de senhas dos nicks.</li>
+      <li>Os Modos Automáticos agora se chamam Modos e têm um dialog próprio, e foi corrigido o erro que impedia os modos de serem colocados no nick ao conectar.</li>
+      <li>As Fontes ganharam um dialog próprio, onde você escolhe a fonte e o tamanho do status, dos canais e dos PVTs, vê um exemplo e aplica também nas janelas abertas.</li>
+      <li>A Completação de Nick agora se chama Completar Nick, com uma Ajuda mais clara.</li>
+      <li>O MOTD abre sempre em uma janela própria, e a opção de mostrar no status foi retirada.</li>
+      <li>O dialog Outros (Ctrl+F5) foi refeito, com as opções separadas em grupos e textos mais claros, e agora fica no fim do menu Configurar.</li>
+      <li>Em Comandos - Opções, o menu Outros agora se chama Logs e reúne os logs gerais, os kicks e bans, as mudanças de modos, os mais kickados e o Seen.</li>
+      <li>Nos menus Outros do status e do canal, os logs ficaram juntos em Logs, e o CTCP saiu do menu do status, porque continua no menu do nick, no PVT e em Comandos - Opções.</li>
+      <li>O Ouvir Mp3 foi retirado, com o tocador e os comandos dele. Para divulgar a música que você ouve, use o /spotify.</li>
+      <li>Novas teclas de atalho: F6 abre os Recados, F10 o Filtro de PVT e DCC, Shift+F1 o histórico de versões, Shift+F9 o Notify e Shift+F12 o dialog do Bouncer, e Shift+F10 divulga a música do Spotify.</li>
+      <li>O Autoidentificar ficou mais simples: as senhas e a forma de login estão juntas em um dialog, e o certificado, que é opcional, tem um dialog e uma Ajuda próprios.</li>
+      <li>Foram corrigidos os botões e textos cortados em alguns dialogs, que agora abrem no tamanho certo em qualquer tela.</li>
+      <li>O dialog do Notify ficou mais largo e mais baixo.</li>
+      <li>Em Cores e Outras Configurações, a opção Texto em Outra Cor agora se chama Texto em Duas Cores, e as duas cores são escolhidas em campos no próprio dialog.</li>
     </ul>
   </section>
 
@@ -117,7 +137,7 @@
 </main>
 
 <footer>
-  <div class="conteudo">Clavyr 9.92 · script para mIRC 7.86+</div>
+  <div class="conteudo">Clavyr 9.93 · script para mIRC 7.86+</div>
 </footer>
 
 </body>
